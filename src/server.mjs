@@ -269,7 +269,7 @@ export function createGateServer({
       if (p === '/api/repos') {
         sendJson(res, 200, {
           ok: true,
-          note: '这是登记清单，不是 GitHub 访问控制；程序不读任何凭据。',
+          note: '这是公开版的示例假锁登记，不是访问控制；程序不读任何凭据。',
           ...reposConfig
         });
         return;

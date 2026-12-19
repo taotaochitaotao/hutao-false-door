@@ -336,7 +336,7 @@ test('会话空闲 30 分钟过期；超时后旧 cookie 无效', async (t) => {
   assert.equal((await json(await fetch(`${base}/api/state`, { headers: { Cookie: s.cookie } }))).status, 401);
 });
 
-test('登记名单四座仓库、无秘密；页面和脚本不接真实 GitHub', async (t) => {
+test('示例名单四把假锁、无秘密；页面和脚本不接真实 GitHub', async (t) => {
   const { base } = await makeGate(t);
   const repos = await (await fetch(`${base}/api/repos`)).json();
   assert.equal(repos.ok, true);

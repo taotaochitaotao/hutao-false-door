@@ -312,7 +312,7 @@ function renderFill() {
         <label for="fillValue">最后一格填什么？</label>
         <div class="round-actions">
           <button class="button primary" type="submit">落锁试试</button>
-          <span class="tiny">填错不会扣分，也不会影响真仓库。</span>
+          <span class="tiny">填错不会扣分，也不会影响任何真实的账号或仓库。</span>
         </div>
       </form>
       <p id="fillHint" class="inline-hint"></p>
@@ -363,8 +363,8 @@ function renderReward() {
         <button id="againBtn" class="button ghost" type="button">再值一班</button>
         <a class="button ghost" href="/exit">不玩了，去找胡桃</a>
       </div>
-      <p id="fakeKeyResult" class="fake-key-result">${tried > 0 ? `你已经拿它试过 ${tried} 次，真仓库一点动静都没有。` : '点一下试试看？它连这扇假门都打不开。'}</p>
-      <p class="tiny">通关记录只在这台机器的假门小账本里，没有接到真实权限。想真的开门，仍要 GitHub 凭据或去找胡桃本人。</p>
+      <p id="fakeKeyResult" class="fake-key-result">${tried > 0 ? `你已经拿它试过 ${tried} 次，外面什么也没被打开。` : '点一下试试看？它连这扇假门都打不开。'}</p>
+      <p class="tiny">通关记录只在这台机器的假门小账本里，没有接到任何真实权限。要访问真实的账号或仓库，请走它们自己的官方入口。</p>
     </div>`;
   document.querySelector('#tryKeyBtn')?.addEventListener('click', async () => {
     if (busy) return;
