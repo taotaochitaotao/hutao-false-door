@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>胡桃的夜班 · 小虫·假门</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="gate-page">
+  <header class="topbar">
+    <a class="brand" href="/"><span aria-hidden="true">🍑</span> 小虫·假门</a>
+    <span class="badge badge-warm">整活小游戏 · 不是登录</span>
+    <a class="exit-link" href="/exit">不玩了，去找胡桃 <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main class="gate-shell">
+    <aside class="progress-rail" aria-label="今晚的进度">
+      <div class="rail-head">
+        <span class="kicker">NIGHT SHIFT</span>
+        <h1>胡桃的夜班</h1>
+        <p class="small">只处理合成数据：<br>没有真相片、真权限、真密钥。</p>
+      </div>
+      <ol id="stageList" class="stage-list">
+        <li data-stage="lights"><span>01</span>灯阵</li>
+        <li data-stage="riddle"><span>02</span>名字谜</li>
+        <li data-stage="memory"><span>03</span>翻牌</li>
+        <li data-stage="permission"><span>04</span>权限快递</li>
+        <li data-stage="fill"><span>05</span>最后一格</li>
+        <li data-stage="reward"><span>06</span>天亮领证</li>
+      </ol>
+      <p class="rail-note">卡住了？<br>每页右上角都能直接走。<br>真实 GitHub 通道从不经这里。</p>
+    </aside>
+
+    <section class="game-stage" aria-labelledby="screenTitle">
+      <div class="stage-top">
+        <span id="chapterCount" class="kicker">等胡桃下班</span>
+        <span class="badge badge-dim" id="sessionTag">合成会话</span>
+      </div>
+      <div id="flash" class="flash" role="status" aria-live="polite"></div>
+      <div id="screen" class="screen">
+        <p class="loading">正在把灯打开…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>小虫·假门 v0.1.0 · 零真凭据 · 只监听 127.0.0.1</span>
+    <span>真钥匙不在游戏里。</span>
+  </footer>
+  <script type="module" src="/gate.js"></script>
+</body>
+</html>

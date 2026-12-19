@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-20",
+  "claim": "公开版的四把示例假锁，不对应任何真实仓库，也不是权限清单。程序不读凭据，也不改变真实访问权限。",
+  "gate": {
+    "kind": "整活诱饵层",
+    "realAccessControl": false,
+    "holdsCredentials": false
+  },
+  "repos": [
+    {
+      "name": "example-1",
+      "owner": "示例",
+      "visibility": "example"
+    },
+    {
+      "name": "example-2",
+      "owner": "示例",
+      "visibility": "example"
+    },
+    {
+      "name": "example-3",
+      "owner": "示例",
+      "visibility": "example"
+    },
+    {
+      "name": "example-4",
+      "owner": "示例",
+      "visibility": "example"
+    }
+  ]
+}

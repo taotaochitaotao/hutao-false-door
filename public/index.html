@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>小虫·假门 — 整活小游戏</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/door.js" defer></script>
+</head>
+<body class="door-page">
+  <a class="skip-link" href="#knock">跳到假口令框</a>
+  <header class="topbar">
+    <a class="brand" href="/"><span aria-hidden="true">🍑</span> 小虫·假门</a>
+    <span class="badge badge-warm">整活小游戏 · 不是登录</span>
+    <a class="exit-link" href="/exit">不玩了，去找胡桃 <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main class="door-layout">
+    <section class="hero" aria-labelledby="heroTitle">
+      <p class="kicker">NIGHT SHIFT · 假的仓库门禁</p>
+      <h1 id="heroTitle">今夜的仓库，<br><span class="highlight">挂着四把假锁。</span></h1>
+      <p class="lead">这里没有真密钥。门锁是坏的，口令是逗你的。帮胡桃值完这班夜，能领一张<strong>只能拿来笑的</strong>整活许可证。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="/tutorial">先看新手教程</a>
+        <a class="button ghost" href="/gate">我赶时间，走检修通道 <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="truths" aria-label="三条实话">
+        <li><span>01</span> 只收假口令，别填真的</li>
+        <li><span>02</span> 通关只给 114514 整活证</li>
+        <li><span>03</span> 随时可以从右上角溜走</li>
+      </ul>
+    </section>
+
+    <section class="door-card" aria-labelledby="knockTitle">
+      <div class="door-glow" aria-hidden="true"></div>
+      <div class="door-graphic" aria-hidden="true">
+        <div class="door">
+          <div class="door-plate">胡桃</div>
+          <div class="door-knob"></div>
+          <div class="door-seam"></div>
+        </div>
+        <span class="door-spark spark-a">✦</span>
+        <span class="door-spark spark-b">·</span>
+        <span class="door-spark spark-c">✧</span>
+      </div>
+      <div class="knock-card">
+        <p class="stamp">FAKE LOGIN · 别认真</p>
+        <h2 id="knockTitle">试试假口令</h2>
+        <p class="small">随便输。不管是什么，这扇门都只会说“不对”。<strong>千万别写真密码。</strong></p>
+        <form id="knockForm" novalidate>
+          <label for="password">假口令（不会被保存）</label>
+          <div class="field">
+            <input id="password" name="password" type="text" inputmode="text" maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="比如 0000">
+            <button class="button primary small-button" type="submit">推门</button>
+          </div>
+        </form>
+        <p id="doorMsg" class="door-msg" role="status" aria-live="polite"></p>
+        <div id="afterWrong" class="after-wrong" hidden>
+          <a class="button ghost small-button" href="/tutorial">翻翻新手教程</a>
+          <a class="button primary small-button" href="/gate">走检修通道</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>小虫·假门 v0.1.0 · 诱饵环，零真凭据</span>
+    <span id="repoCount" class="filament">正在数今晚的假锁…</span>
+  </footer>
+</body>
+</html>

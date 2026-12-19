@@ -1,0 +1,13 @@
+{
+  "name": "hutao-false-door",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "小虫·假门：一个写明“整活小游戏，不是登录”的本地小游戏。不接真实账号或凭据。",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node 门卫.mjs start",
+    "test": "node 门卫.mjs verify"
+  }
+}
